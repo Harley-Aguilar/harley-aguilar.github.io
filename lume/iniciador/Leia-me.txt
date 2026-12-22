@@ -1,0 +1,11 @@
+Lume • Sol para Windows
+
+Extraia todos os arquivos. Abra Abrir-Lume.cmd. Mantenha a janela aberta enquanto usar a IA. O iniciador abre https://harley-aguilar.github.io/lume/ em uma aba conectada. Se o navegador pedir acesso à rede local, permita nessa aba para que o Lume consiga falar com o Codex deste computador. Feche o iniciador com Ctrl+C ao terminar.
+
+Em Gerar com IA, escolha Texto, PDF, Link ou Prova. O painel indica o modelo escolhido. Clique em Gerar prévia e revise o conteúdo antes de salvar. O aplicativo prioriza o 6.2 Sol Instant se o Codex anunciar essa opção. Caso contrário, seleciona o menor esforço anunciado de um modelo Sol visível, dando preferência ao 6.2 em empate. Sem um Sol disponível, a geração automática para. Cada solicitação ao Codex pode consumir cota.
+
+O iniciador requer Node.js recente e o aplicativo Codex para Windows com uma sessão do ChatGPT. Não exige chave de API. Um identificador temporário conecta a aba ao iniciador local. Não compartilhe o link de conexão. O programa só escuta em 127.0.0.1. A geração envia o material ao Codex e, para links públicos, pode usar pesquisa web. Para PDF use texto selecionável. Limite de 160 mil caracteres por envio. Algumas aulas exigem transcrição.
+
+O GitHub publica os arquivos da plataforma. Cartões e histórico ficam no navegador. Para migrar do Lume anterior, abra a versão antiga no mesmo navegador e endereço, exporte em Configurações e restaure esse backup na aba nova antes de criar cartões. Restaurar substitui a coleção da aba de destino.
+
+O modo local usa http://127.0.0.1:41736/ e mantém a coleção separada da versão GitHub. Use Abrir-local.cmd para acessar a coleção do antigo iniciador ou se o navegador bloquear a conexão do GitHub.
