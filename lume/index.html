@@ -30,7 +30,21 @@ dialog{border-radius:21px;box-shadow:0 15px 80px #14133424;border:0;padding:26px
 .dark .grades button{background:color-mix(in srgb,var(--g) 28%,#1c192a);color:color-mix(in srgb,var(--g) 35%,white)}
 .dark :is(.err,.red){color:#ff97a9}
 @media(max-width:720px){.dark .hero:before{background:linear-gradient(90deg,#272043f5,#30274fbd 57%,#28184f44)}}
-.bc{display:grid;gap:16px;min-width:0}.bc .panel,.bhome{padding:20px;min-width:0}.bc .brow,.bhome{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.bhome{justify-content:space-between;margin-bottom:18px}.bc .bdays{display:grid;grid-template-columns:repeat(14,1fr);gap:5px;margin:16px 0}.bdays button{justify-content:center;padding:9px 1px;border-radius:10px;background:var(--bg);color:var(--text);border:1px solid var(--line)}.bdays .ok{color:#107c65;background:#caf5e7}.bdays button[aria-current=true]{background:#6946df;color:white}.bc .bcols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.bc p,.bc li,.bc summary,.bc label{line-height:1.55;font-size:15px;margin:9px 0;overflow-wrap:anywhere}.bc a{color:var(--p);font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}.bc h2,.bc h3{margin:8px 0;line-height:1.25}.bc summary{cursor:pointer;font-weight:600}.bc .bq{display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid var(--line);padding:9px 0}.bc .bq label{min-width:128px;flex:1}.bc select{width:76px;padding:8px;border:1px solid var(--line);border-radius:9px}.bc textarea{width:100%;min-height:88px;padding:12px;font:inherit;border-radius:10px;resize:vertical}.bc .btime{font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--p)}.bc .bresult{padding:12px;background:var(--bg);border-radius:12px}.bc .bnote{display:block;font-size:13px;color:var(--muted);line-height:1.5}.bc .bbar{display:block;height:6px;border-radius:8px;background:var(--line);overflow:hidden}.bc .bbar i{display:block;height:100%;background:#7854ee}.bc .bcheck{display:flex;align-items:center;gap:8px}.bc .bcheck input{width:18px;height:18px;accent-color:#7854ee}.bc button{white-space:normal;height:auto;min-height:38px}.bc .brow a{margin-right:8px}.bc .bwarn{color:var(--p);font-weight:700}@media(max-width:850px){.bc .bcols{grid-template-columns:1fr}.bc .bdays{grid-template-columns:repeat(7,1fr)}.bc .panel{padding:15px}.bc .bq label{min-width:95px}}</style></head>
+.bc{display:grid;gap:16px;min-width:0}.bc .panel,.bhome{padding:20px;min-width:0}.bc .brow,.bhome{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.bhome{justify-content:space-between;margin-bottom:18px}.bc .bdays{display:grid;grid-template-columns:repeat(14,1fr);gap:5px;margin:16px 0}.bdays button{justify-content:center;padding:9px 1px;border-radius:10px;background:var(--bg);color:var(--text);border:1px solid var(--line)}.bdays .ok{color:#107c65;background:#caf5e7}.bdays button[aria-current=true]{background:#6946df;color:white}.bc .bcols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.bc p,.bc li,.bc summary,.bc label{line-height:1.55;font-size:15px;margin:9px 0;overflow-wrap:anywhere}.bc a{color:var(--p);font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}.bc h2,.bc h3{margin:8px 0;line-height:1.25}.bc summary{cursor:pointer;font-weight:600}.bc .bq{display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid var(--line);padding:9px 0}.bc .bq label{min-width:128px;flex:1}.bc select{width:76px;padding:8px;border:1px solid var(--line);border-radius:9px}.bc textarea{width:100%;min-height:88px;padding:12px;font:inherit;border-radius:10px;resize:vertical}.bc .btime{font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--p)}.bc .bresult{padding:12px;background:var(--bg);border-radius:12px}.bc .bnote{display:block;font-size:13px;color:var(--muted);line-height:1.5}.bc .bbar{display:block;height:6px;border-radius:8px;background:var(--line);overflow:hidden}.bc .bbar i{display:block;height:100%;background:#7854ee}.bc .bcheck{display:flex;align-items:center;gap:8px}.bc .bcheck input{width:18px;height:18px;accent-color:#7854ee}.bc button{white-space:normal;height:auto;min-height:38px}.bc .brow a{margin-right:8px}.bc .bwarn{color:var(--p);font-weight:700}@media(max-width:850px){.bc .bcols{grid-template-columns:1fr}.bc .bdays{grid-template-columns:repeat(7,1fr)}.bc .panel{padding:15px}.bc .bq label{min-width:95px}}
+.gbuttons,.gline{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.gbuttons{margin-top:10px}.gline{justify-content:space-between}.gline .gbuttons{margin:0}
+#gbar{position:sticky;top:8px;z-index:5;margin:0 0 18px;padding:16px 20px;background:var(--surface,#fff);box-shadow:0 4px 20px #25204210;border:1px solid var(--line);border-radius:18px}
+#gbar strong{display:block;font-size:1.13rem}#gbar small,#gclock{color:var(--p);font-weight:700}
+#gclock{font-size:2rem;font-variant-numeric:tabular-nums}
+#gbar progress{width:100%;height:6px;margin:10px 0;accent-color:var(--p)}
+#gbar span{font-size:.88rem;color:var(--muted)}
+#gbar.expired{outline:2px solid var(--p)}#gbar.expired span{color:var(--p);font-weight:700}
+.gfocus aside,.gfocus .mobile,.gfocus .top{display:none!important}.gfocus main{margin:0 auto;width:100%;max-width:960px}.gfocus .wrap{padding:20px}
+#gbar button{padding:8px 12px;font-size:.88rem}
+@media(max-width:690px){#gbar{padding:12px;top:0}#gbar strong{font-size:.95rem}#gbar .gline>div:first-child{flex:1;min-width:0}#gbar small{font-size:.67rem}#gclock{font-size:1.52rem}#gbar button{padding:7px;font-size:.82rem}.gfocus .wrap{padding:10px}.gbuttons{gap:5px}}
+@media(max-height:560px){#gbar{position:relative}}
+
+</style></head>
 <body><div id="app"><div class="loading"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NiA0NiI+PHJlY3QgeD0iNCIgeT0iOSIgcng9IjYiIHdpZHRoPSIyNiIgaGVpZ2h0PSIzMiIgdHJhbnNmb3JtPSJyb3RhdGUoLTE3IDE3IDI1KSIgZmlsbD0iI2IxOWFmZiIvPjxyZWN0IHg9IjEyIiB5PSI0IiB3aWR0aD0iMjkiIGhlaWdodD0iMzYiIHJ4PSI3IiBmaWxsPSIjNjc0NGVhIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHRyYW5zZm9ybT0icm90YXRlKDEwIDI2IDIyKSIvPjxwYXRoIGQ9Ik0yNyAxMVEyNyAyMSAzNiAyM1EyNiAyMyAyNCAzM1EyNCAyMyAxNSAyMVEyNSAyMSAyNyAxMSIgZmlsbD0id2hpdGUiLz48L3N2Zz4K" width="56" alt="">Carregando seus estudos…</div></div><dialog id="modal"></dialog><div id="toast" role="status"></div><div id="sync" role="alert"></div><script type="module">
 window.lumeLocal=true
 
@@ -420,6 +434,7 @@ function render(){
  <header class="top"><div><h1>${title}</h1><p>${home?today[0].toUpperCase()+today.slice(1):page==='review'?'Repetição espaçada':did?h(sub(sid).name):sid?count(sets(sid).length,'conteúdo'):'Seu espaço de estudos'}</p></div>
  <div class="actions">${page==='review'?btn('exit','Encerrar sessão','X','outline'):icon('search','Search','Buscar (Ctrl + K)')+btn('batch','Importar','Upload','outline ai')+btn('create','Criar','Plus','primary')}</div></header>
  ${home?bhome()+dashboard():page==='banco'?bview():page==='subjects'?subjects():page==='cards'?collection():page==='agenda'?agenda():page==='stats'?stats():review()}</div></main>`
+ mountGuide()
 }
 const section=(title,right='')=>`<header class="section"><h2>${title}</h2>${right}</header>`
 function dashboard(){
@@ -671,7 +686,7 @@ document.addEventListener('click',e=>{
  const b=e.target.closest('[data-a]');if(!b)return
  const {a,id}=b.dataset,ev=db.events.find(x=>x.id===id)
 
- const actions={berr,bgrade,bfinish,bday:()=>bshow(+id),bnew:()=>bqueue(+id),brev:()=>start(brevs().slice(0,18)),breport:()=>download('Lume-Ciclo-1.txt',breport(),'text/plain;charset=utf-8'),
+ const actions={...guideActions,berr,bgrade,bfinish,bday:()=>bshow(+id),bnew:()=>bqueue(+id),brev:()=>start(brevs().slice(0,18)),breport:()=>download('Lume-Ciclo-1.txt',breport(),'text/plain;charset=utf-8'),
  menu:()=>document.body.classList.toggle('show'),close,go:()=>go(id),home:()=>go('home'),settings,search,subject:()=>subjectForm(),editSubject:()=>subjectForm(id),openSubject:()=>go('subjects',id),openDeck:()=>go('cards',deck(id).sid,id),newDeck:()=>deckForm(id||sid),editDeck:()=>deckForm('',id),newCard:()=>cardForm('',id),editCard:()=>cardForm(id),
  create:()=>dialog('Criar',`<div class="choicesMenu">${btn('newCard','Flashcard','Layers')}${btn('newDeck','Conteúdo','FolderPlus')}${btn('subject','Matéria','BookOpen')}${btn('event','Sessão de estudo','CalendarPlus')}${btn('batch','Importar','Upload','tint')}</div>`),
  batch:()=>db.subjects.length?batchForm():subjectForm('','batch'),theme:switchTheme,drop:()=>b.closest('.draft').remove(),
@@ -710,7 +725,7 @@ async function launch(){
  let state
  if(local)state=JSON.parse(localStorage.getItem('lume-v1')||'null')
  else{let r=await fetch('/api/study',{cache:'no-store'});if(!r.ok)throw Error('Entre na sua conta para acessar seus estudos.');state=await r.json()}
- db=state?.data||initial();rev=state?.rev||0;bi=Number.isInteger(db.bb14?.at)&&bd[db.bb14.at]?db.bb14.at:0;if(location.hash==='#bancarios')page='banco';render()
+ db=state?.data||initial();rev=state?.rev||0;bi=Number.isInteger(db.bb14?.at)&&bd[db.bb14.at]?db.bb14.at:0;if(location.hash==='#bancarios')page='banco';if(guide()){bi=guide().day;page='banco'}else if(bs().days[bi]?.done&&nextDay()>=0)bi=nextDay();render()
  if(!state?.data)save()
  setInterval(()=>{if(!modal.open&&['home','subjects','agenda'].includes(page)&&!document.hidden)render()},30000)
  }catch(e){app.innerHTML=`<div class="loading">Não foi possível carregar seus estudos.<p>${h(e.message)}</p><button class="primary" onclick="location.reload()">Tentar novamente</button></div>`}
@@ -789,7 +804,7 @@ function bfinish(){
  let z=bx()
  if(!z.done&&bqs(bi).length&&!z.graded)return toast('Corrija as questões primeiro.')
  if(!z.done&&bd[bi][1].some(i=>cards('','b14-'+i).filter(c=>c.seen).length<6))return toast('Responda aos seis cartões de cada aula primeiro.')
- z.done=!z.done;save();render();toast(z.done?'Dia concluído!':'Conclusão desmarcada')
+ z.done=!z.done;if(z.done){if(guide()?.day===bi)delete bs().guide;bs().at=nextDay()<0?bi:nextDay()}save();render();toast(z.done?'Dia concluído!':'Conclusão desmarcada')
 }
 
 function berr(){
@@ -802,6 +817,117 @@ function berr(){
  done('Cartão na fila de revisão')
  })
 }
+
+const nextDay=()=>bd.findIndex((_,j)=>!bs().days[j]?.done)
+const guide=()=>db?.bb14?.guide
+function blocks(j){
+ const ts=bd[j][1],essay=!bqs(j).length,sim=!ts.length
+ return [['Recuperação de memória',sim||essay?10:12],
+ ...ts.map(i=>[bt[i].s+' · '+bt[i].n,essay?15:22]),
+ essay?['Oficina de redação',50]:sim?['Minissimulado',45]:['Questões',24],
+ [sim?'Correção e análise':'Fechamento',sim?35:essay?15:10]]
+}
+let sound
+function enableSound(){
+ try{sound??=new AudioContext();sound.resume().catch(()=>{})}catch{}
+}
+function signal(message){
+ toast(message)
+ try{
+ if(sound){const o=sound.createOscillator(),v=sound.createGain(),t=sound.currentTime
+ o.frequency.value=820;v.gain.value=.16;v.gain.exponentialRampToValueAtTime(.001,t+.85)
+ o.connect(v).connect(sound.destination);o.start();o.stop(t+.9)}
+ }catch{}
+ try{if(document.hidden&&Notification.permission==='granted')new Notification('Lume · Tempo esgotado',{body:message,tag:'lume-step'})}catch{}
+}
+const left=g=>g.until?Math.max(0,g.until-Date.now()):g.ms
+function tick(){
+ const g=guide(),clock=$('#gclock')
+ if(!g||!clock)return
+ const ms=left(g),n=Math.ceil(ms/1000),list=blocks(g.day)
+ if(g.until&&!ms){
+ g.ms=g.until=0;save()
+ signal(list[g.i+1]?'A seguir · '+list[g.i+1][0]:'Tempo encerrado. Confira as pendências do dia.')
+ paintGuide()
+ return
+ }
+ const label=[Math.floor(n/60),n%60].map(x=>String(x).padStart(2,'0')).join(':')
+ if(clock.textContent!==label)clock.textContent=label
+ $('#gprogress').value=1-ms/(list[g.i][1]*60000)
+ document.title=(ms?label:'Tempo esgotado')+' · Lume'
+}
+function paintGuide(){
+ const g=guide(),list=blocks(g.day),[name,min]=list[g.i],next=list[g.i+1],end=!left(g)
+ const here=page==='banco'&&bi===g.day
+ const bar=$('#gbar')
+ bar.classList.toggle('expired',end)
+ bar.innerHTML='<div class="gline"><div><small>DIA '+(g.day+1)+' · ETAPA '+(g.i+1)+' DE '+list.length+' · '+min+' MIN</small><strong>'+h(name)+'</strong></div><b id="gclock" role="timer"></b></div><progress id="gprogress" max="1"></progress><div class="gline"><span role="status">'+(end?'Tempo esgotado! ':g.until?'':'Em pausa · ')+(next?'A seguir · '+h(next[0]):'Última etapa do dia')+'</span><div class="gbuttons">'+
+ (end?btn('gextra','+5 min','','outline'):btn('gpause',g.until?'Pausar':'Continuar','','outline'))+
+ (g.i?btn('gprev','Anterior','','outline'):'')+
+ (next?btn('gnext','Avançar','','primary'):btn('gend','Finalizar sessão','','primary'))+
+ (here?btn('gfocus',g.focus?'Ver plano':'Modo foco','','link'):btn('greturn','Voltar ao estudo','','link'))+
+ (here&&!g.focus?btn('gstop','Encerrar guia','','link'):'')+'</div></div>'
+ tick()
+}
+function mountGuide(){
+ const g=guide(),j=nextDay(),home=$('.bhome'),bc=$('.bc')
+ document.body.classList.toggle('gfocus',!!(g?.focus&&(bc&&bi===g.day||page==='review'&&session?.bank)))
+ if(!g)document.title='Lume · Estudos'
+ if(home||bc){
+ const k=home?j:bi
+ const controls='<div class="gbuttons">'+(g?btn('greturn','Retomar dia '+(g.day+1),'','primary'):k>=0&&!bs().days[k]?.done?btn('gbegin','Iniciar estudo · Dia '+(k+1),'','primary',k):j>=0?btn('gbegin','Iniciar dia '+(j+1),'','primary',j):'<b>Ciclo concluído</b>')+btn('gremind','Lembrete diário','CalendarDays','outline')+'</div>'
+ if(home)home.insertAdjacentHTML('beforeend',controls)
+ else if(!g||bi!==g.day||!g.focus)bc.firstElementChild.insertAdjacentHTML('beforeend',controls)
+ }
+ if(!g)return
+ const wrap=$('.wrap')
+ wrap.querySelector('.top').insertAdjacentHTML('afterend','<section id="gbar" class="panel"></section>')
+ if(bc&&bi===g.day&&g.focus){
+ const panels=[...bc.querySelectorAll('section.panel')].slice(1,-1)
+ const current=panels[g.i]
+ const hint=bc.querySelector('small.bnote')
+ const more=bd[bi][1].length
+ const content=[current]
+ if(g.i&&g.i<=more&&hint)content.push(hint)
+ if(g.i===panels.length-1&&bqs(bi).length)content.push(panels[g.i-1])
+ bc.replaceChildren(...content)
+ }
+ paintGuide()
+}
+function enterBlock(dayIndex,i){
+ enableSound()
+ const ms=blocks(dayIndex)[i][1]*60000
+ bs().guide={day:dayIndex,i,ms,until:Date.now()+ms,focus:guide()?.focus??true}
+ bshow(dayIndex)
+}
+function remind(){
+ const prev=db.events.find(e=>e.guideDaily)
+ dialog('Lembrete diário',field('when','Horário local',prev?time(prev.at):'19:00','time','required')+'<p>Salve também no Google Agenda ou importe o arquivo .ics para receber alertas com o Lume fechado. A repetição é diária até você cancelar.</p>'+submit('Salvar e abrir opções'),o=>{
+ let at=new Date(day()+'T'+o.when)
+ if(+at<=Date.now())at.setDate(at.getDate()+1)
+ const ev=prev||{id:uid(),guideDaily:true}
+ Object.assign(ev,{name:'BB + Caixa · Estudo guiado',at:+at,duration:90,repeat:'DAILY',note:'Abra o plano do Lume e clique em Iniciar estudo. '+location.href.split('#')[0]+'#bancarios'})
+ if(!prev)db.events.push(ev)
+ done('Lembrete salvo no Lume');google(ev.id)
+ })
+}
+const guideActions={
+ gbegin:()=>{const k=page==='home'?nextDay():bs().days[bi]?.done?nextDay():bi
+ if(k>=0)enterBlock(k,0)
+ try{if(Notification.permission==='default')Notification.requestPermission().catch(()=>{})}catch{}},
+ gpause:()=>{enableSound();const g=guide();g.ms=left(g);g.until=g.until?0:Date.now()+g.ms;save();paintGuide()},
+ gextra:()=>{enableSound();const g=guide();g.ms=300000;g.until=Date.now()+g.ms;save();paintGuide()},
+ gprev:()=>enterBlock(guide().day,guide().i-1),
+ gnext:()=>enterBlock(guide().day,guide().i+1),
+ gfocus:()=>{guide().focus=!guide().focus;save();render();scrollTo(0,0)},
+ greturn:()=>{enableSound();bshow(guide().day)},
+ gend:()=>{const j=guide().day;delete bs().guide;bshow(j);$('#app [data-a="bfinish"]').scrollIntoView({block:'center'});toast('Confira as pendências e clique em Concluir dia.')},
+ gstop:()=>confirmAction('Encerrar o guia?','O cronômetro será encerrado. Suas respostas e anotações continuarão salvas.',()=>{delete bs().guide;done('Guia encerrado')}),
+ gremind:remind
+}
+setInterval(tick,500)
+document.addEventListener('visibilitychange',tick)
+document.addEventListener('click',()=>{if(guide())enableSound()})
 
 launch()
 
